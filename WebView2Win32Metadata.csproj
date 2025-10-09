@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.Windows.WinmdGenerator/0.63.31-preview">
+
+	<PropertyGroup>
+		<OutputWinmd>bin\Microsoft.Web.WebView2.Win32.winmd</OutputWinmd>
+		<WinmdVersion>1.0.3537.50</WinmdVersion>
+		<GenerateAssemblyVersionInfo>false</GenerateAssemblyVersionInfo>
+		<UseWinSDKAssets>true</UseWinSDKAssets>
+		<AdditionalIncludes>$(ProgramFiles)\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include</AdditionalIncludes>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<WebView2Headers Include="$(PkgMicrosoft_Web_WebView2)\build\native\include\*.h" />
+		<WebView2Libs Include="$(PkgMicrosoft_Web_WebView2)\build\native\arm64\WebView2Loader.dll.lib;$(PkgMicrosoft_Web_WebView2)\build\native\x64\WebView2Loader.dll.lib;$(PkgMicrosoft_Web_WebView2)\build\native\x86\WebView2Loader.dll.lib" />
+
+		<ImportLibs Include="@(WebView2Libs)">
+			<StaticLibs>WebView2Loader=WebView2LoaderStatic</StaticLibs>
+		</ImportLibs>
+
+		<Partition Include="main.cpp">
+			<TraverseFiles>@(WebView2Headers)</TraverseFiles>
+			<Namespace>Microsoft.Web.WebView2.Win32</Namespace>
+			<ExcludeFromCrossarch>true</ExcludeFromCrossarch>
+		</Partition>
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Web.WebView2" Version="$(WinmdVersion)" GeneratePathProperty="true" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <PackageReference Update="Microsoft.Windows.SDK.CPP" Version="10.0.26100.6584" />
+	</ItemGroup>
+
+</Project>

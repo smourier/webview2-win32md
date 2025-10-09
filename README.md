@@ -10,10 +10,14 @@ Then, clone this repo and run the following command from the repo root:
 ```
 The build may take a few minutes, but when it's done the winmd file should be in `bin\Microsoft.Web.WebView2.Win32.winmd`.
 
+> [!TIP]
+> Make sure the **ClangSharpPInvokeGenerator** dotnet tool is not installed globally.
+> If it is, it's version may be too high and the build may fail with a "error CS0246: The type or namespace name 'NativeAnnotation' could not be found" error.
+
 ## Updating the Metadata
 When new versions of the WebView2 SDK are released, you can update the version used to build the metadata by updating this version number in [WebView2Win32Metadata.proj](./WebView2Win32Metadata.proj):
 ```xml
-    <WinmdVersion>1.0.3296.44</WinmdVersion>
+    <WinmdVersion>1.0.3537.50</WinmdVersion>
 ```
 
 ## Dependencies
@@ -22,4 +26,4 @@ When new versions of the WebView2 SDK are released, you can update the version u
 - [WebView2 SDK](https://aka.ms/webview2)
 
 ## Related Projects
-- [webview2-rs](https://github.com/wravery/webview2-rs)
+- [WebView2Aot](https://github.com/smourier/WebView2Aot)
