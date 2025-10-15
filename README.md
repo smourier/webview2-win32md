@@ -4,7 +4,10 @@ Generator project for `Microsoft.Web.WebView2.Win32.winmd`, using the out-of-tre
 ## Getting Started
 Install the [dotnet CLI](https://docs.microsoft.com/en-us/dotnet/core/tools/) if you don't already have it.
 
-Then, clone this repo and run the following command from the repo root:
+> [!TIP] although it's a Visual Studio project, the Visual Studio build won't work
+
+So, clone this repo and run the following command from the repo root:
+
 ```cmd
 > dotnet build
 ```
