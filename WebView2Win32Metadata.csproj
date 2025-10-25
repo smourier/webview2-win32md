@@ -28,7 +28,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-	  <PackageReference Update="Microsoft.Windows.SDK.CPP" Version="10.0.26100.6584" />
+	  <PackageReference Update="Microsoft.Windows.SDK.CPP" Version="10.0.26100.6901" />
 	</ItemGroup>
 
 </Project>
