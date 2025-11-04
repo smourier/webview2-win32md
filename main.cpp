@@ -5,3 +5,4 @@
 #include <sdkddkver.h>
 
 #include <WebView2.h>
+#include <WebView2Interop.h>
