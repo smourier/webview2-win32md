@@ -5,7 +5,7 @@ Generator project for `Microsoft.Web.WebView2.Win32.winmd`, using the out-of-tre
 Install the [dotnet CLI](https://docs.microsoft.com/en-us/dotnet/core/tools/) if you don't already have it.
 
 > [!NOTE]
-> although it's a Visual Studio project, the Visual Studio build won't work
+> although it's a Visual Studio project, Visual Studio's "Build" command won't work
 
 So, clone this repo and run the following command from the repo root:
 
@@ -15,7 +15,7 @@ So, clone this repo and run the following command from the repo root:
 The build may take a few minutes, but when it's done the winmd file should be in `bin\Microsoft.Web.WebView2.Win32.winmd`.
 
 > [!TIP]
-> Make sure the **ClangSharpPInvokeGenerator** dotnet tool is not installed globally.
+> In case of build issues, make sure the **ClangSharpPInvokeGenerator** dotnet tool is not installed globally.
 > If it is, it's version may be too high and the build may fail with a "error CS0246: The type or namespace name 'NativeAnnotation' could not be found" error.
 
 ## Updating the Metadata
