@@ -2,7 +2,7 @@
 
 	<PropertyGroup>
 		<OutputWinmd>bin\Microsoft.Web.WebView2.Win32.winmd</OutputWinmd>
-		<WinmdVersion>1.0.3800.47</WinmdVersion>
+		<WinmdVersion>1.0.3856.49</WinmdVersion>
 		<GenerateAssemblyVersionInfo>false</GenerateAssemblyVersionInfo>
 		<UseWinSDKAssets>true</UseWinSDKAssets>
 		<AdditionalIncludes>$(ProgramFiles)\Microsoft Visual Studio\18\Professional\VC\Tools\MSVC\14.50.35717\include</AdditionalIncludes>
@@ -25,7 +25,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3800.47" GeneratePathProperty="true" />
+		<PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3856.49" GeneratePathProperty="true" />
 	</ItemGroup>
 
 	<ItemGroup>
