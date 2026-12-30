@@ -1,8 +1,8 @@
-﻿<Project Sdk="Microsoft.Windows.WinmdGenerator/0.71.45-preview">
+﻿<Project Sdk="Microsoft.Windows.WinmdGenerator/0.71.60-preview">
 
 	<PropertyGroup>
 		<OutputWinmd>bin\Microsoft.Web.WebView2.Win32.winmd</OutputWinmd>
-		<WinmdVersion>1.0.4402.50</WinmdVersion>
+		<WinmdVersion>1.0.4443.33</WinmdVersion>
 		<GenerateAssemblyVersionInfo>false</GenerateAssemblyVersionInfo>
 		<UseWinSDKAssets>true</UseWinSDKAssets>
 		
@@ -56,7 +56,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4402.50" GeneratePathProperty="true" />
+		<PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4443.33" GeneratePathProperty="true" />
 	</ItemGroup>
 
 	<ItemGroup>
