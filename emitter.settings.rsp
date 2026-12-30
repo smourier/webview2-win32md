@@ -1,0 +1,7 @@
+--memberRemap
+ICoreWebView2CompositionController3::DragEnter::effect=[In][Out]
+ICoreWebView2CompositionController3::DragOver::effect=[In][Out]
+ICoreWebView2CompositionController3::Drop::effect=[In][Out]
+ICoreWebView2CompositionControllerInterop2::DragEnter::effect=[In][Out]
+ICoreWebView2CompositionControllerInterop2::DragOver::effect=[In][Out]
+ICoreWebView2CompositionControllerInterop2::Drop::effect=[In][Out]
